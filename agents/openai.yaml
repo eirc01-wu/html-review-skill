@@ -1,3 +1,3 @@
 interface:
-  display_name: HTML Review Studio
-  short_description: 管理工作区本地 HTML 批改器（v23.0），可视化批改 AI 生成的 HTML 原型，支持多草稿、批注状态机、DOM 验收与免 Python 语音批注。
+  display_name: HTML Review Skill
+  short_description: Local-first visual review studio for any AI-generated HTML file — capture exact DOM targets, export AI Review Package v2.3, and auto-verify revisions.
